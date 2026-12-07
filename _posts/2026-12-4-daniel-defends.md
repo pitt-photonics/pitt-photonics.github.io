@@ -2,7 +2,7 @@
 layout: post
 title: Daniel defends his PhD!
 sub-title: 
-image: /img/members_xingyu.jpg
+image: /img/members_daniel.jpg
 tags: [graduate students, graduation]
 comments: false
 ---
