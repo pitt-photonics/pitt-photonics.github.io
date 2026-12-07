@@ -31,32 +31,6 @@ Email: nathan [dot] youngblood [at] pitt.edu<br>
 
 <h2>Graduate Students</h2>
 <div style="display: inline-block; width: 100%;">
-<img style="float: left; margin: 20px 15px 15px 0px" src="/img/members_xingyu.jpg" height="250" width="250"/>
-<h3>Xingyu Zhang</h3>
-<p style="margin: 10px 0">
-PhD Student (co-advised by Prof. Feng Xiong)<br>
- - MEMS Department, University of Pittsburgh (Fall 2020-Present)<br>
-Educational background:<br>
- - MSc in MSE, University of Pennsylvania (2019-2020)<br>
- - BSc in MSE, Ohio State University (2015-2017)<br>
-Email: xiz219 [at] pitt.edu<br>
-</p>
-</div>
-
-<div style="display: inline-block; width: 100%;">
-<img style="float: left; margin: 20px 15px 15px 0px" src="/img/members_daniel.jpg" height="250" width="250"/>
-<h3>Daniel Vaz</h3>
-<p style="margin: 10px 0">
-PhD Student<br>
- - ECE Department, University of Pittsburgh (Spring 2022-Present)<br>
-Educational background:<br>
- - MSc in MSE, University of Illinois at Urbana-Champaign (2020-2021)<br>
- - BSc in MSE and Engineering Physics, University of Illinois at Urbana-Champaign (2015-2020)<br>
-Email: dav56 [at] pitt.edu<br>
-</p>
-</div>
-
-<div style="display: inline-block; width: 100%;">
 <img style="float: left; margin: 20px 15px 15px 0px" src="/img/members_shenghan.jpg" height="250" width="250"/>
 <h3>Shenghan Gao</h3>
 <p style="margin: 10px 0">
@@ -106,7 +80,13 @@ Email: shriya.k [at] pitt.edu<br>
 <hr>
 
 <h2>Group Alumni</h2>
-<h3>Graduate Students</h3>
+<h3>Former Graduate Students</h3>
+<p>Daniel Vaz (2026)<br>
+ - Current Position: Product Engineer at Coherent
+</p>
+<p>Xingyu Zhang (2026)<br>
+ - Current Position: Photonic Test Engineer
+</p>
 <p>Nicholas Nobile (2026)<br>
  - Current Position: Postdoc at Sandia National Labs
 </p>
