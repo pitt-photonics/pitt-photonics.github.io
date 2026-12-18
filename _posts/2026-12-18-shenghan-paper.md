@@ -2,7 +2,7 @@
 layout: post
 title: Shenghan's paper featured in APL Photonics
 sub-title: 
-image: /img/OIL_paper.jpg
+image: /img/OIL_paper.png
 tags: [photonic computing, publications]
 comments: false
 ---
