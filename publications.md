@@ -13,7 +13,9 @@ use-site-title: false
 
 * Xingyu Zhang, Daniel Vaz, Chi-Yi Kao, Marcus Tamura, Xiong Feng, Carlos A. Ríos Ocampo, Bhavin J. Shastri, Nathan Youngblood, "Energy-Efficient Non-Volatile Photonic Switching via Composition-Engineered Sn-Doped GST," ***arXiv*** 2609.38404 (2026) [Link](https://arxiv.org/abs/2609.38404)
 
-* Shenghan Gao, Kathy Lüdge, Francesco Da Ros, Nathan Youngblood, "Distributed Coherent Optical Computing via Injection-Locked Photonic Networks," ***arXiv*** 2604.13450 (2026) [Link](https://arxiv.org/abs/2604.13450)
+* Shenghan Gao, Kathy Lüdge, Francesco Da Ros, Nathan Youngblood, "Distributed Coherent Optical Computing via Injection-Locked Photonic Networks," ***APL Photonics*** 11, 126113 (2026) [Link](https://doi.org/10.1063/5.0349339)
+
+* Daniel Vaz, Yuanjun Guan, Qiaochu Wan, Bobby, Anshul Ramavath, Brandon Vargo, Juntong Ye, Yuzhi He, Jonathan Beaumariage, Om Patel, Kenji Watanabe, Takashi Taniguchi, Feng Xiong, James Hone, Nathan Youngblood, Igor V. Bondarev, Zheng Sun, David Snoke, "Counterdirectional Exciton and Trion Motion in Applied Electric Field," *Accepted in **Nano Letters*** (2026)
 
 * Hongyi Sun, Yi-Siou Huang, Junyeob Song, Francis Vásquez-Aza, Christopher S Whittington, Nathan Youngblood, Sharon M Weiss, Georges Pavlidis, Amit Agrawal, Carlos A. Ríos Ocampo, "Ultra-Thin Aluminum-Doped Silver for Transmissive Thermally Reconfigurable Visible Photonics," *Under Review* (2026) [Link](https://arxiv.org/abs/2603.17042)
 
